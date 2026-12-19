@@ -241,15 +241,17 @@
       <article class="project" data-tags="data ml">
         <header>
           <h3>Prédiction de pannes de disques : une approche orientée exploitation</h3>
-          <p class="meta">Python / en cours / données Backblaze Drive Stats 2025</p>
+          <p class="meta">Python / terminé / données Backblaze Drive Stats 2025</p>
         </header>
-        <p>Étude de la prédiction de pannes de disques durs du point de vue de l'exploitation : le but n'est pas seulement un bon score, mais une prédiction utile à temps.</p>
+        <p>Étude de la prédiction de pannes de disques durs du point de vue de l'exploitation : le but n'est pas seulement un bon score, mais une prédiction utile à temps et une décision rentable. Projet terminé : trois questions de recherche traitées et rapport final rédigé.</p>
         <div class="details" id="d2"><div class="details-inner">
         <ul>
           <li>Configuration centralisée et reproductible : horizons de prédiction, <strong>délais d'alerte minimaux</strong>, attributs SMART critiques, <strong>ratios de coûts</strong></li>
           <li>Audit du schéma des fichiers CSV quotidiens, conversion en <strong>Parquet</strong> compressé, requêtes avec <strong>DuckDB</strong></li>
-          <li>Veille scientifique : 5 articles sur la prédiction de pannes et l'apprentissage sensible aux coûts</li>
-          <li>Phase actuelle : exploration du T1 2025 pour formuler la problématique ; extension prévue à l'année complète</li>
+          <li>Étiquetage sans fuite, validation temporelle par blocs successifs, modèles de classification, de survie et de durée de vie restante, rejoués jour par jour sous un budget d'alertes quotidien</li>
+          <li>Résultats sur l'année 2025 complète (117,4 M de disque-jours) : <strong>21,4 % des pannes sont silencieuses</strong> ; avec 50 alertes par jour, <strong>11,0 %</strong> des pannes sont détectées au moins 7 jours à l'avance, soit 4,8 fois la règle de base</li>
+          <li>Calibration isotonique pondérée et seuil de décision selon le ratio de coûts : l'alerte devient rentable dès qu'une panne coûte 5 fois une fausse alerte</li>
+          <li>Veille scientifique : 5 articles sur la prédiction de pannes et l'apprentissage sensible aux coûts, rapport final et présentation</li>
         </ul>
         </div></div>
         <button class="toggle" type="button" aria-expanded="false" aria-controls="d2" data-more="Voir les détails" data-less="Masquer les détails">Voir les détails</button>

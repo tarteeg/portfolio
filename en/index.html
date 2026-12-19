@@ -241,15 +241,17 @@
       <article class="project" data-tags="data ml">
         <header>
           <h3>Disk Failure Prediction: an Operations-Centered Approach</h3>
-          <p class="meta">Python / in progress / Backblaze Drive Stats 2025 data</p>
+          <p class="meta">Python / completed / Backblaze Drive Stats 2025 data</p>
         </header>
-        <p>Study of hard-drive failure prediction from an operations standpoint: the goal is not just a good score, but a prediction that is useful in time.</p>
+        <p>Study of hard-drive failure prediction from an operations standpoint: the goal is not just a good score, but a prediction that is useful in time and a decision that pays off. Completed project: three research questions answered and final report written.</p>
         <div class="details" id="d2"><div class="details-inner">
         <ul>
           <li>Centralized, reproducible configuration: prediction horizons, <strong>minimum warning times</strong>, critical SMART attributes, <strong>cost ratios</strong></li>
           <li>Schema audit of daily CSV files, conversion to compressed <strong>Parquet</strong>, queries with <strong>DuckDB</strong></li>
-          <li>Literature review: 5 papers on failure prediction and cost-sensitive learning</li>
-          <li>Current phase: Q1 2025 exploration to frame the problem statement; extension to the full year planned</li>
+          <li>Leak-free labels, forward-chaining temporal validation, classification, survival and remaining-useful-life models, replayed day by day under a daily alert budget</li>
+          <li>Results on the full 2025 year (117.4M drive-days): <strong>21.4% of failures are silent</strong>; with 50 alerts per day, <strong>11.0%</strong> of failures are caught at least 7 days ahead, 4.8 times the baseline rule</li>
+          <li>Weighted isotonic calibration and decision threshold driven by the cost ratio: alerting pays off once a failure costs 5 times a false alarm</li>
+          <li>Literature review: 5 papers on failure prediction and cost-sensitive learning, final report and presentation</li>
         </ul>
         </div></div>
         <button class="toggle" type="button" aria-expanded="false" aria-controls="d2" data-more="Show details" data-less="Hide details">Show details</button>
